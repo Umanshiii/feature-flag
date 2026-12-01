@@ -17,3 +17,7 @@ A centralized, low-latency feature toggle and release governance platform design
 * **Cache & State Store:** Redis
 * **Validation & Settings:** Pydantic v2 & Pydantic-Settings
 * **Authentication:** JWT (OAuth2 Password Bearer)
+
+## License
+
+Distributed under the Apache 2.0 License. See `LICENSE` for more information.
